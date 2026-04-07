@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome | Jamaica Estrada</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.greeting-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.greeting-box{
+background:#fff;
+padding:40px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+max-width:500px;
+}
+
+.greeting-box h1{
+color:#2E6B46;
+margin-bottom:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="greeting-container">
+<div class="greeting-box">
+<h1>Welcome!</h1>
+<p>Hello! I’m Jamaica Estrada 👋</p>
+<p>Explore my portfolio, projects, and skills.</p>
+
+<button onclick="goHome()">Enter Portfolio</button>
+</div>
+</div>
+
+<script>
+function goHome(){
+window.location.href="home.html";
+}
+</script>
+
+</body>
+</html>
